@@ -1,0 +1,11 @@
+customer_id,name,email,signup_date,country
+1,Sarah Smith,sarah.smith@example.com,2023-05-21,Germany
+2,Jessica Jones,jessica.jones@example.com,2023-02-22,India
+3,Michael Martin,michael.martin@example.com,2023-08-05,USA
+4,John Williams,john.williams@example.com,2023-04-22,Germany
+5,Thomas Lee,thomas.lee@example.com,2023-01-14,India
+6,Robert Jackson,robert.jackson@example.com,2023-08-03,Germany
+7,Joseph Martin,joseph.martin@example.com,2023-05-23,USA
+8,Emily Anderson,emily.anderson@example.com,2023-06-24,France
+9,David Miller,david.miller@example.com,2023-06-22,Canada
+10,Michael Wilson,michael.wilson@example.com,2023-02-19,Australia
